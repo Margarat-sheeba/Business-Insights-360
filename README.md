@@ -200,7 +200,15 @@ Enhance advanced analytics (Python integration)
 
 # 📷 Screenshots
 
-(Add screenshots of each dashboard — very important for recruiters)
+<img width="1540" height="856" alt="image" src="https://github.com/user-attachments/assets/b7d75ae5-ea2d-4409-be87-4ddba30797b1" />
+<img width="1414" height="786" alt="image" src="https://github.com/user-attachments/assets/447f608d-7292-4924-8944-ade05dc33a70" />
+<img width="1412" height="792" alt="image" src="https://github.com/user-attachments/assets/a60c3f68-1a99-46d3-9b70-d86ea4f3a661" />
+<img width="1412" height="794" alt="image" src="https://github.com/user-attachments/assets/55679219-2a64-4a2c-8a80-8288d6dd7884" />
+<img width="1418" height="788" alt="image" src="https://github.com/user-attachments/assets/68e77ff1-d2ec-406d-b77c-b5eda7a4356f" />
+<img width="1410" height="794" alt="image" src="https://github.com/user-attachments/assets/50e807a1-a2ef-473b-b774-6718f991fefc" />
+<img width="1414" height="786" alt="image" src="https://github.com/user-attachments/assets/6016d1c6-67d2-44b0-b5ff-a8eaa99b3b77" />
+<img width="1414" height="788" alt="image" src="https://github.com/user-attachments/assets/e6d85fe6-3897-4caa-96db-b2971d5b4f84" />
+
 
 ---
 
